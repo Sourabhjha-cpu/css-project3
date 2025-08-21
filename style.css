@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:  0 40px;
+}
+#nav-part1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+.gola{
+    height: 25px;
+    width: 25px;
+    background-color: black;
+    border-radius: 50%;
+}
+#nav-part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+#nav-part2 h4{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#nav h5{
+    display: none;
+}
+#nav-part2 h4 span{
+    color: gray;
+    margin-left: 25px;
+}
+#nav2{
+    height: 70px;
+    width: 100%;
+   
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 0 50px;
+}
+#nav2 h3{
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+#content{
+    height: calc(100% - 150px);
+    width: 100%;
+   
+}
+
+#text-content{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+#text-content::-webkit-scrollbar{
+  background-color: transparent;
+  height: 7px;
+}
+#text-content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+
+.elem{
+    height: 100%;
+    width: 60%;
+    flex-shrink: 0;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.elem h1{
+    font-size: 7vw;
+    font-weight: 300;
+}
+#image-content{
+     height: 60%;
+     width: 100%;
+     display: flex;
+     overflow-x: auto;
+}
+#image-content::-webkit-scrollbar{
+    display: none;
+}
+#image-content img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width:600px) {
+    
+    #nav{
+    height: 70px;
+    width: 100%;
+   
+    padding:  0 25px;
+}
+#nav-part1{
+    gap: 0px;
+}
+.gola{
+    height: 16px;
+    width: 16px;
+    background-color: black;
+    border-radius: 50%;
+}
+#nav-part2{
+    
+    gap: 30px;
+    align-items: center;
+}
+
+#nav-part2 h4{
+    font-size: 15px;
+    font-weight: 600;
+    display: none;
+}
+#nav-part2 h4:nth-child(1){
+    display: initial;
+    margin-right: 25px;
+}
+#nav-part2 h4 span{
+    color: gray;
+    margin-left: 10px;
+}
+#nav h5{
+    display: initial;
+}
+#nav h5 i{
+    font-size: 20px;
+}
+
+#nav2{
+    height: 70px;
+    width: 100%;
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 25px;
+}
+#nav2 h3{
+    font-size: 2.5vw;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #444;
+}
+
+#content{
+    height: calc(100% - 140px);
+    width: 100%;
+   
+}
+
+#text-content{
+    height: 35%;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+#text-content::-webkit-scrollbar{
+  background-color: transparent;
+  height: 5px;
+}
+#text-content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+
+.elem{
+    height: 100%;
+    width: fit-content;
+    flex-shrink: 0;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+
+}
+
+.elem h1{
+    font-size: 24vw;
+    white-space: nowrap;
+    font-weight: 300;
+}
+#image-content{
+     height: 65%;
+     width: 100%;
+     display: flex;
+     overflow-x: auto;
+}
+#image-content::-webkit-scrollbar{
+    display: none;
+}
+#image-content img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#image-content img :nth-child(3){
+   object-position: left;      
+}
+}
